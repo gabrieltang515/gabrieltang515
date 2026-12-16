@@ -4,6 +4,13 @@ Computer Science & Business student at NUS. I build small products end to end an
 
 📍 Singapore · [LinkedIn](https://www.linkedin.com/in/gabriel-tang-203389268)
 
+## Currently building: [HELB](https://www.helbapp.com)
+
+HELB (Help Buy) connects shoppers in Singapore with travellers who can bring back things sold only overseas, from Japanese snacks to Korean skincare and limited-run merch. Shoppers post a request, a traveller heading there takes it on, and HELB holds the payment until both sides confirm the hand-over. It runs as a Telegram mini-app with a mobile app on the way, has about 5,000 users, and is backed by NUS and BLOCK71.
+
+**Stack:** TypeScript, React Native (Expo), Express, Supabase (Postgres), Telegram Mini Apps\
+[helbapp.com](https://www.helbapp.com) · [Try it on Telegram](https://t.me/helbapp_bot)
+
 ## Things I've built
 
 ### Worked: workout planner on the App Store
@@ -38,6 +45,6 @@ Type "what can I make with spinach and chicken?" and get recipes with steps, sub
 ## Tools
 
 - **Languages:** Python, TypeScript, JavaScript, Swift, Java, SQL
-- **Backend and data:** Node.js, Postgres / PostGIS, Cloudflare Workers, Docker
+- **Backend and data:** Node.js, Express, Supabase, Postgres / PostGIS, Cloudflare Workers, Docker
 - **ML:** XGBoost, scikit-learn, pandas
 - **Apps:** SwiftUI, React Native (Expo), Streamlit
