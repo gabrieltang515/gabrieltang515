@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
-  <img alt="gabriel@nus neofetch: CS & Business at NUS, building HELB (about 5,000 users, backed by NUS and BLOCK71), shipped Worked on the App Store and Hazey" src="./assets/terminal-light.svg" width="100%">
+  <img alt="gabriel@nus neofetch: CS & Business at NUS, building HELB (about 2,000 registered users, backed by BLOCK71), shipped Worked on the App Store and Hazey" src="./assets/terminal-light.svg" width="100%">
 </picture>
 
 📍 Singapore · [LinkedIn](https://www.linkedin.com/in/gabriel-tang-203389268) · [helbapp.com](https://www.helbapp.com)
 
 ## Projects
 
-**[HELB](https://www.helbapp.com)** · overseas finds, brought home by travellers. ~5,000 users, backed by NUS and BLOCK71 · [try it on Telegram](https://t.me/helbapp_bot)\
+**[HELB](https://www.helbapp.com)** · overseas finds, brought home by travellers. ~2,000 registered users, backed by BLOCK71 · [try it on Telegram](https://t.me/helbapp_bot)\
 `TypeScript · Expo · Supabase · Telegram Mini Apps`
 
 **[Worked](https://apps.apple.com/sg/app/worked/id6747326259)** · workout planner and logger, live on the App Store · [code](https://github.com/gabrieltang515/Worked)\
