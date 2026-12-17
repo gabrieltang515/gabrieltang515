@@ -22,6 +22,11 @@
 **[Recipier](https://github.com/Recipier1/Recipier)** · ask for recipes in plain English\
 `Python · ChromaDB · Streamlit`
 
+## Practice
+
+**[leetcodes](https://github.com/gabrieltang515/leetcodes)** · my LeetCode solutions\
+`Python · Algorithms · Data structures`
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrieltang515/gabrieltang515/output/github-snake-dark.svg">
   <img alt="A snake eating Gabriel's GitHub contribution graph" src="https://raw.githubusercontent.com/gabrieltang515/gabrieltang515/output/github-snake.svg" width="100%">
