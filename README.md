@@ -3,7 +3,7 @@
   <img alt="gabriel@nus neofetch: CS & Business at NUS, building HELB (about 2,000 registered users, backed by BLOCK71), shipped Worked (iOS) and Hazey" src="./assets/terminal-light.svg" width="100%">
 </picture>
 
-📍 Singapore · [LinkedIn](https://www.linkedin.com/in/gabriel-tang-203389268) · [helbapp.com](https://www.helbapp.com)
+📍 Singapore · [gabrieltang515.github.io](https://gabrieltang515.github.io) · [LinkedIn](https://www.linkedin.com/in/gabriel-tang-203389268) · [helbapp.com](https://www.helbapp.com)
 
 ## Projects
 
